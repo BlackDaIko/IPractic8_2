@@ -1,0 +1,34 @@
+/* Задача 1: Сделать все параграфы синими */
+p {
+    color: blue;
+}
+
+.text {
+    color: green;
+}
+
+#main-text {
+    color: red;
+}
+
+/* Задача 2: Сделать границу у блока */
+.box {
+    border: 2px solid black;
+}
+
+.simple-box {
+    border: 1px dashed gray;
+}
+
+#special-box {
+    border: 3px solid red;
+}
+
+/* Задача 3: Изменить фон контейнера */
+.container {
+    background: lightgray !important;
+}
+
+#main-container {
+    background: yellow;
+}
